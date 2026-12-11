@@ -1,0 +1,6 @@
+{
+  "name": "TOWIN BRO FITNESS",
+  "description": "Premium 3D Interactive Virtual Gym, Calisthenics & Strength Training Platform, and AI Personal Fitness Trainer based in Segun Bagicha, Dhaka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
